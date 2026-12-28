@@ -6,6 +6,14 @@ I collaborated with a partner to create a desktop version of the Clue board game
 
 
 
+## Gameplay demo
+
+https://github.com/user-attachments/assets/6e3885d3-c8a6-4b48-af11-d308f6e02c78
+
+
+
+
+
 ## Screenshots
 
 ### Board and legal moves
